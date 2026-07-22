@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Stylo·Man Barbearia — Barbearia Premium em Salvador, BA</title>
+<meta name="description" content="Barbearia premium em Santa Madalena, Salvador. Corte, barba e combo com técnica premiada, ambiente climatizado e nota 4,9 no Google. Agende pelo WhatsApp.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/jpeg" href="stylo-man-logo.jpg">
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="Stylo·Man Barbearia — Salvador, BA">
+<meta property="og:description" content="Corte, barba e combo com técnica premiada, ambiente climatizado e nota 4,9 no Google.">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Stylo·Man Barbearia",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Vasco da Gama, 613 · Box 05",
+    "addressLocality": "Salvador",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+  },
+  "telephone": "+5571988465945",
+  "priceRange": "R$30-R$55",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "91"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "08:00", "closes": "20:00" }
+  ]
+}
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body { background:#050505; overscroll-behavior-y:none; }
+section[id] { scroll-margin-top:84px; }
+.sm-root { position:relative; width:100%; background:#050505; color:#fff; font-family:'Inter',sans-serif; overflow-x:hidden; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+a, button { touch-action:manipulation; }
+a:focus-visible, button:focus-visible { outline:2px solid #d4af37; outline-offset:3px; border-radius:4px; }
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  .sm-kicker, .sm-card .ic, .sm-about-mono, .sm-about-ring, .sm-scroll-hint, .sm-dust span, .sm-title .gold { animation:none !important; }
+  .reveal { transform:none !important; transition:opacity .3s ease !important; }
+}
+
+/* ---- nav ---- */
+.sm-nav { position:fixed; top:0; left:0; right:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:max(22px,env(safe-area-inset-top)) max(34px,env(safe-area-inset-right)) 22px max(34px,env(safe-area-inset-left)); background:transparent; border-bottom:1px solid transparent; -webkit-backdrop-filter:blur(0px); backdrop-filter:blur(0px); transition:background .4s,padding .4s,border-color .4s,backdrop-filter .4s; }
+.sm-nav.scrolled { background:rgba(5,5,5,.78); border-bottom-color:rgba(212,175,55,.15); padding-top:max(14px,env(safe-area-inset-top)); padding-bottom:14px; -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px); }
+.sm-logo { display:flex; align-items:center; text-decoration:none; }
+.sm-logo-img { height:42px; width:42px; border-radius:50%; object-fit:cover; border:1px solid rgba(212,175,55,.4); display:block; transition:height .4s,width .4s; }
+.sm-nav.scrolled .sm-logo-img { height:36px; width:36px; }
+.sm-navlinks { display:flex; gap:26px; align-items:center; }
+.sm-navlinks a { color:rgba(255,255,255,.6); text-decoration:none; font-size:12.5px; letter-spacing:1.5px; text-transform:uppercase; transition:color .3s; cursor:pointer; }
+.sm-navlinks a:hover, .sm-navlinks a.active { color:#d4af37; }
+.sm-nav-cta { display:inline-flex; align-items:center; padding:10px 22px; border-radius:40px; background:linear-gradient(120deg,#f6e27a,#d4af37); color:#050505 !important; font-family:'Cinzel',serif; font-size:12px; letter-spacing:1px; text-decoration:none; font-weight:600; transition:filter .2s; }
+.sm-navright { display:flex; align-items:center; gap:26px; }
+.sm-burger { display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; background:none; border:none; cursor:pointer; padding:0; touch-action:manipulation; }
+.sm-burger span { display:block; width:22px; height:2px; background:#d4af37; transition:transform .3s,opacity .3s; }
+.sm-burger[aria-expanded="true"] span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.sm-burger[aria-expanded="true"] span:nth-child(2) { opacity:0; }
+.sm-burger[aria-expanded="true"] span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+.sm-mobile-menu { position:fixed; inset:0; z-index:45; background:rgba(5,5,5,.97); -webkit-backdrop-filter:blur(20px); backdrop-filter:blur(20px); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; padding:max(30px,env(safe-area-inset-top)) 30px max(30px,env(safe-area-inset-bottom)); transform:translateY(-100%); opacity:0; transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s; pointer-events:none; overflow-y:auto; }
+.sm-mobile-menu.open { transform:translateY(0); opacity:1; pointer-events:auto; }
+.sm-mobile-menu a { color:#fff; text-decoration:none; font-family:'Cinzel',serif; font-size:22px; letter-spacing:1px; padding:10px 22px; touch-action:manipulation; }
+.sm-mobile-menu a.active { color:#d4af37; }
+.sm-mobile-menu .sm-nav-cta { margin-top:10px; padding:14px 32px; font-size:14px; }
+
+/* ---- back to top ---- */
+.sm-topbtn { position:fixed; right:max(22px,env(safe-area-inset-right)); bottom:max(22px,env(safe-area-inset-bottom)); z-index:40; width:46px; height:46px; border-radius:50%; border:1px solid rgba(212,175,55,.35); background:rgba(5,5,5,.75); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); color:#d4af37; font-size:18px; cursor:pointer; opacity:0; transform:translateY(12px); pointer-events:none; transition:opacity .3s,transform .3s; touch-action:manipulation; }
+.sm-topbtn.show { opacity:1; transform:translateY(0); pointer-events:auto; }
+
+.sm-hero { position:relative; height:560px; width:100%; overflow:hidden; }
+.sm-hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1; transform:scale(1.06); will-change:transform; }
+.sm-hero-overlay { position:absolute; inset:0; z-index:2; pointer-events:none; background:linear-gradient(180deg,rgba(5,5,5,.4) 0%,rgba(5,5,5,.12) 32%,rgba(5,5,5,.5) 76%,rgba(5,5,5,.92) 100%),linear-gradient(90deg,rgba(5,5,5,.45) 0%,transparent 32%,transparent 68%,rgba(5,5,5,.3) 100%); }
+.sm-dust { position:absolute; inset:0; z-index:3; pointer-events:none; overflow:hidden; will-change:transform; }
+.sm-dust span { position:absolute; bottom:-10px; border-radius:50%; background:#d4af37; opacity:0; filter:blur(.5px); box-shadow:0 0 6px 1px rgba(212,175,55,.6); animation-name:smdust; animation-timing-function:ease-in; animation-iteration-count:infinite; }
+@keyframes smdust { 0%{opacity:0; transform:translateY(0);} 10%{opacity:.7;} 85%{opacity:.35;} 100%{opacity:0; transform:translateY(-560px);} }
+.sm-hero-copy { position:absolute; z-index:10; left:34px; bottom:40px; max-width:520px; pointer-events:none; }
+.sm-kicker { display:inline-block; font-size:11px; letter-spacing:4px; text-transform:uppercase; color:#d4af37; margin-bottom:16px; padding:6px 14px; border:1px solid rgba(212,175,55,.35); border-radius:40px; background:rgba(212,175,55,.05); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); animation:smfloat 4.5s ease-in-out infinite; }
+.sm-title { font-family:'Cinzel',serif; font-weight:700; font-size:58px; line-height:.98; letter-spacing:1px; }
+.sm-title span { display:block; background:linear-gradient(180deg,#fff 0%,#b9b9b9 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+.sm-title .gold { background:linear-gradient(120deg,#fff3c4 0%,#f6e27a 30%,#d4af37 65%,#e8c158 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; text-shadow:0 0 26px rgba(212,175,55,.5); filter:drop-shadow(0 0 16px rgba(212,175,55,.4)); animation:smglow 3.5s ease-in-out infinite; }
+@keyframes smglow { 0%,100%{ filter:drop-shadow(0 0 12px rgba(212,175,55,.35)); } 50%{ filter:drop-shadow(0 0 26px rgba(212,175,55,.75)); } }
+.sm-sub { margin-top:18px; font-size:14.5px; line-height:1.6; color:rgba(255,255,255,.62); font-weight:300; max-width:400px; }
+.sm-rating { position:absolute; z-index:10; right:34px; bottom:44px; text-align:right; padding:18px 24px; border-radius:16px; background:rgba(255,255,255,.05); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border:1px solid rgba(212,175,55,.25); box-shadow:0 25px 50px -20px rgba(0,0,0,.6); transition:transform .4s cubic-bezier(.2,.8,.2,1); transform-style:preserve-3d; }
+.sm-rating .num { font-family:'Cinzel',serif; font-size:44px; color:#d4af37; line-height:1; }
+.sm-stars { color:#d4af37; letter-spacing:2px; font-size:14px; margin-top:4px; }
+.sm-rating small { display:block; color:rgba(255,255,255,.55); font-size:11px; letter-spacing:1px; margin-top:6px; }
+.sm-scroll-hint { position:absolute; z-index:10; left:50%; bottom:20px; transform:translateX(-50%); color:rgba(255,255,255,.3); font-size:10px; letter-spacing:3px; text-transform:uppercase; animation:smpulse 2.4s ease-in-out infinite; }
+@keyframes smpulse { 0%,100%{opacity:.3;transform:translateX(-50%) translateY(0)} 50%{opacity:.8;transform:translateX(-50%) translateY(5px)} }
+@keyframes smfloat { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-6px);} }
+@keyframes smiconfloat { 0%,100%{transform:translateY(0) rotateZ(0deg);} 50%{transform:translateY(-4px) rotateZ(-4deg);} }
+.sm-hero-fallback { position:absolute; inset:0; z-index:0; background:radial-gradient(circle at 25% 15%,rgba(212,175,55,.16),transparent 55%),linear-gradient(160deg,#141414 0%,#050505 75%); }
+
+.sm-section { position:relative; z-index:5; padding:70px 34px; }
+.sm-eyebrow { font-size:11px; letter-spacing:4px; text-transform:uppercase; color:#d4af37; margin-bottom:12px; }
+.sm-h2 { font-family:'Cinzel',serif; font-size:32px; color:#fff; margin-bottom:8px; letter-spacing:.5px; }
+.sm-lead { color:rgba(255,255,255,.55); font-size:14px; font-weight:300; margin-bottom:40px; max-width:460px; line-height:1.6; }
+.sm-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+.sm-card { position:relative; padding:30px 26px; border-radius:16px; background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.015)); border:1px solid rgba(255,255,255,.08); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,border-color .5s; transform-style:preserve-3d; cursor:pointer; overflow:hidden; touch-action:manipulation; }
+.sm-card::before { content:''; position:absolute; inset:0; background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(212,175,55,.14),transparent 40%); opacity:0; transition:opacity .4s; }
+.sm-card:hover::before { opacity:1; }
+.sm-card:hover { border-color:rgba(212,175,55,.4); box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 40px -10px rgba(212,175,55,.25); }
+.sm-card:active { border-color:rgba(212,175,55,.4); }
+.sm-card .ic { width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:linear-gradient(145deg,rgba(212,175,55,.2),rgba(212,175,55,.04)); border:1px solid rgba(212,175,55,.25); color:#d4af37; font-size:22px; margin-bottom:18px; animation:smiconfloat 3.4s ease-in-out infinite; }
+.sm-card h3 { font-family:'Cinzel',serif; font-size:18px; color:#fff; margin-bottom:8px; transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+.sm-card:hover h3 { transform:translateZ(16px); }
+.sm-card p { color:rgba(255,255,255,.55); font-size:13px; font-weight:300; line-height:1.55; }
+.sm-card .price { margin-top:16px; font-size:20px; color:#d4af37; font-family:'Cinzel',serif; transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+.sm-card:hover .price { transform:translateZ(24px); }
+.sm-card .price small { color:rgba(255,255,255,.4); font-size:11px; font-family:'Inter'; }
+
+/* ---- trust bar ---- */
+.sm-trustbar { display:flex; flex-wrap:wrap; justify-content:center; gap:16px; padding:26px 34px; border-top:1px solid rgba(255,255,255,.06); border-bottom:1px solid rgba(255,255,255,.06); }
+.sm-trustbar div { display:flex; align-items:center; gap:9px; font-size:12px; letter-spacing:.5px; color:rgba(255,255,255,.6); padding:10px 18px; border-radius:40px; border:1px solid rgba(255,255,255,.08); background:rgba(255,255,255,.02); transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s,background .4s; transform-style:preserve-3d; cursor:default; }
+.sm-trustbar div:hover { border-color:rgba(212,175,55,.35); background:rgba(212,175,55,.05); }
+.sm-trustbar span.ic { color:#d4af37; font-size:15px; }
+
+/* ---- galeria ---- */
+.sm-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,160px)); gap:14px; justify-content:center; max-width:600px; }
+.sm-gallery-item { position:relative; aspect-ratio:4/5; border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,.08); background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01)); transform-style:preserve-3d; transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s; cursor:pointer; }
+.sm-gallery-item::before { content:''; position:absolute; inset:0; z-index:2; background:radial-gradient(320px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.22),transparent 45%); opacity:0; transition:opacity .4s; pointer-events:none; }
+.sm-gallery-item:hover::before { opacity:1; }
+.sm-gallery-item:hover { border-color:rgba(212,175,55,.4); }
+.sm-gallery-item img { width:100%; height:100%; object-fit:cover; display:block; }
+.sm-gallery-empty { display:flex; align-items:center; justify-content:center; text-align:center; padding:16px; }
+.sm-gallery-empty::after { content:'✂ foto em breve'; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:rgba(212,175,55,.4); }
+
+/* ---- about / experience ---- */
+.sm-about { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
+.sm-about-features { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:10px; }
+.sm-about-features li { list-style:none; padding:14px; border-radius:14px; border:1px solid transparent; transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s,background .4s; transform-style:preserve-3d; }
+.sm-about-features li:hover { border-color:rgba(212,175,55,.25); background:rgba(255,255,255,.03); }
+.sm-about-features .ic { color:#d4af37; font-size:18px; margin-bottom:8px; display:block; }
+.sm-about-features b { display:block; font-family:'Cinzel',serif; font-size:14px; color:#fff; margin-bottom:5px; }
+.sm-about-features p { font-size:12.5px; color:rgba(255,255,255,.5); line-height:1.5; font-weight:300; }
+.sm-about-visual { position:relative; width:100%; aspect-ratio:1; max-width:320px; margin:0 auto; perspective:900px; }
+.sm-about-ring { position:absolute; inset:0; border:1px solid rgba(212,175,55,.25); border-radius:50%; animation:smspin 18s linear infinite; }
+.sm-about-ring.r2 { inset:28px; border-color:rgba(212,175,55,.15); animation-duration:24s; animation-direction:reverse; }
+.sm-about-mono { position:absolute; inset:0; font-family:'Cinzel',serif; font-size:64px; font-weight:700; transform-style:preserve-3d; animation:smrotate3d 9s linear infinite; }
+.sm-about-face { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+.sm-about-face-back { transform:rotateY(180deg); font-size:52px; }
+.sm-about-mono .gold { background:linear-gradient(120deg,#f6e27a 0%,#d4af37 45%,#9c7a1e 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+@keyframes smrotate3d { 0%{transform:rotateY(0deg)} 100%{transform:rotateY(360deg)} }
+@keyframes smspin { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
+
+.sm-testimonials { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+.sm-quote { position:relative; overflow:hidden; padding:28px 26px; border-radius:16px; background:linear-gradient(160deg,rgba(212,175,55,.06),rgba(255,255,255,.01)); border:1px solid rgba(255,255,255,.07); transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s; transform-style:preserve-3d; }
+.sm-quote::before { content:''; position:absolute; inset:0; background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),rgba(212,175,55,.14),transparent 42%); opacity:0; transition:opacity .4s; pointer-events:none; }
+.sm-quote:hover::before { opacity:1; }
+.sm-quote:hover { border-color:rgba(212,175,55,.3); }
+.sm-quote p { font-size:13.5px; color:rgba(255,255,255,.72); line-height:1.6; font-weight:300; font-style:italic; transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+.sm-quote:hover p { transform:translateZ(14px); }
+.sm-quote .who { margin-top:16px; display:flex; align-items:center; gap:11px; transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+.sm-quote:hover .who { transform:translateZ(22px); }
+.sm-quote .av { width:34px; height:34px; border-radius:50%; background:linear-gradient(145deg,#d4af37,#8a6d1c); display:flex; align-items:center; justify-content:center; font-family:'Cinzel'; font-size:14px; color:#050505; font-weight:600; }
+.sm-quote .who b { display:block; font-size:12.5px; color:#fff; font-weight:500; }
+.sm-quote .who span { font-size:10.5px; color:rgba(255,255,255,.5); }
+
+/* ---- contact / map ---- */
+.sm-contact { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:stretch; }
+.sm-map { border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,.08); min-height:320px; filter:grayscale(.4) invert(.92) contrast(.9); transition:transform .5s cubic-bezier(.2,.8,.2,1); transform-style:preserve-3d; }
+.sm-map iframe { width:100%; height:100%; min-height:320px; border:0; display:block; }
+.sm-contact-card { padding:30px 28px; border-radius:16px; background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.015)); border:1px solid rgba(255,255,255,.08); display:flex; flex-direction:column; gap:18px; justify-content:center; transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .5s; transform-style:preserve-3d; }
+.sm-contact-card:hover { border-color:rgba(212,175,55,.3); }
+.sm-contact-row { display:flex; gap:14px; align-items:flex-start; }
+.sm-contact-row .ic { color:#d4af37; font-size:17px; margin-top:2px; }
+.sm-contact-row b { display:block; font-size:12.5px; color:#fff; font-family:'Cinzel',serif; letter-spacing:.5px; margin-bottom:3px; }
+.sm-contact-row span { font-size:12.5px; color:rgba(255,255,255,.55); line-height:1.5; }
+.sm-contact-row #smStatus.closed { color:#e2795c; }
+.sm-contact-row #smStatus:not(.closed) { color:#8fd19e; }
+.sm-contact-card .sm-btn { align-self:flex-start; margin-top:6px; }
+
+.sm-cta { text-align:center; padding:64px 34px 74px; position:relative; z-index:5; }
+.sm-cta .sm-h2 { margin-bottom:22px; }
+.sm-btn { position:relative; display:inline-flex; align-items:center; gap:10px; padding:16px 34px; border-radius:50px; font-family:'Cinzel',serif; font-size:14px; letter-spacing:1.5px; color:#050505; background:linear-gradient(120deg,#f6e27a,#d4af37); border:none; cursor:pointer; overflow:hidden; transition:transform .3s,box-shadow .3s,filter .2s; box-shadow:0 10px 40px -8px rgba(212,175,55,.5); text-decoration:none; }
+.sm-btn:hover { box-shadow:0 16px 50px -6px rgba(212,175,55,.7); transform:translateY(-2px); }
+.sm-btn:active, .sm-nav-cta:active { filter:brightness(.92); transform:translateY(1px) scale(.97); }
+.sm-info { display:flex; flex-wrap:wrap; justify-content:center; gap:28px; margin-top:34px; }
+.sm-info div { text-align:center; }
+.sm-info .lab { font-size:10px; letter-spacing:2px; text-transform:uppercase; color:#d4af37; margin-bottom:5px; }
+.sm-info .val { font-size:12.5px; color:rgba(255,255,255,.6); }
+.sm-divider { height:1px; background:linear-gradient(90deg,transparent,rgba(212,175,55,.3),transparent); margin:0 34px; }
+.sm-cursor { position:fixed; width:34px; height:34px; border:1px solid rgba(212,175,55,.6); border-radius:50%; pointer-events:none; z-index:100; transform:translate(-50%,-50%); transition:width .25s,height .25s,background .25s; mix-blend-mode:difference; display:none; }
+@media (hover:hover){ .sm-cursor{display:block;} }
+
+.sm-footer { padding:26px 34px; text-align:center; font-size:11px; letter-spacing:.5px; color:rgba(255,255,255,.3); border-top:1px solid rgba(255,255,255,.06); }
+.sm-dash-trigger { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; margin-left:4px; border:none; background:none; color:rgba(255,255,255,.4); font-size:13px; cursor:pointer; vertical-align:middle; touch-action:manipulation; transition:color .3s,transform .3s; }
+.sm-dash-trigger:hover, .sm-dash-trigger:focus-visible { color:#d4af37; transform:rotate(45deg); }
+
+/* ---- dashboard (métricas locais, sem SaaS) ---- */
+.sm-dash-overlay { position:fixed; inset:0; z-index:80; background:rgba(5,5,5,.86); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; padding:20px max(20px,env(safe-area-inset-right)) 20px max(20px,env(safe-area-inset-left)); opacity:0; pointer-events:none; transition:opacity .35s; }
+.sm-dash-overlay.open { opacity:1; pointer-events:auto; }
+.sm-dash-panel { position:relative; width:100%; max-width:640px; max-height:88vh; overflow-y:auto; padding:34px 30px; border-radius:20px; background:linear-gradient(160deg,#141414,#0a0a0a); border:1px solid rgba(212,175,55,.3); box-shadow:0 40px 80px -20px rgba(0,0,0,.8); transform:translateY(16px) scale(.97); transition:transform .35s cubic-bezier(.2,.8,.2,1); }
+.sm-dash-overlay.open .sm-dash-panel { transform:translateY(0) scale(1); }
+.sm-dash-close { position:absolute; top:16px; right:16px; width:34px; height:34px; border-radius:50%; border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.05); color:#fff; font-size:14px; cursor:pointer; display:flex; align-items:center; justify-content:center; touch-action:manipulation; transition:border-color .25s,color .25s; }
+.sm-dash-close:hover { border-color:rgba(212,175,55,.4); color:#d4af37; }
+.sm-dash-note { font-size:12px; color:rgba(255,255,255,.45); line-height:1.55; margin:6px 0 24px; max-width:460px; }
+
+.sm-dash-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.sm-dash-kpi { padding:16px; border-radius:12px; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.08); }
+.sm-dash-kpi-label { font-size:10.5px; letter-spacing:.4px; color:rgba(255,255,255,.5); margin-bottom:8px; line-height:1.3; }
+.sm-dash-kpi-value { font-size:26px; color:#d4af37; font-weight:600; line-height:1; }
+
+.sm-dash-section { margin-bottom:26px; }
+.sm-dash-section h4 { font-family:'Cinzel',serif; font-size:13px; letter-spacing:.5px; color:#fff; margin-bottom:14px; font-weight:600; }
+
+.sm-dash-bar-row { display:flex; align-items:center; gap:12px; padding:7px 4px; border-radius:8px; cursor:default; outline:none; transition:background .2s; }
+.sm-dash-bar-row:hover, .sm-dash-bar-row:focus-visible { background:rgba(212,175,55,.08); }
+.sm-dash-bar-label { flex:0 0 150px; font-size:12px; color:rgba(255,255,255,.65); }
+.sm-dash-bar-track { flex:1; height:12px; border-radius:6px; background:rgba(255,255,255,.06); overflow:hidden; }
+.sm-dash-bar-fill { height:100%; min-width:2px; border-radius:0 4px 4px 0; background:#d4af37; transition:width .5s cubic-bezier(.2,.8,.2,1); }
+.sm-dash-bar-value { flex:0 0 34px; text-align:right; font-size:12px; color:rgba(255,255,255,.75); font-variant-numeric:tabular-nums; }
+
+.sm-dash-bars-cols { display:flex; align-items:flex-end; gap:10px; padding:6px 4px 0; }
+.sm-dash-col { flex:1; display:flex; flex-direction:column; align-items:center; gap:6px; border-radius:8px; padding:4px 2px; outline:none; transition:background .2s; }
+.sm-dash-col:hover, .sm-dash-col:focus-visible { background:rgba(212,175,55,.08); }
+.sm-dash-col-value { font-size:11px; color:rgba(255,255,255,.7); font-variant-numeric:tabular-nums; }
+.sm-dash-col-track { width:100%; max-width:28px; height:90px; display:flex; align-items:flex-end; background:rgba(255,255,255,.06); border-radius:6px; overflow:hidden; }
+.sm-dash-col-fill { width:100%; min-height:2px; border-radius:4px 4px 0 0; background:#d4af37; transition:height .5s cubic-bezier(.2,.8,.2,1); }
+.sm-dash-col-label { font-size:10px; color:rgba(255,255,255,.45); }
+
+.sm-dash-table-wrap { margin-bottom:22px; }
+.sm-dash-table-wrap summary { font-size:12px; color:#d4af37; cursor:pointer; letter-spacing:.5px; }
+.sm-dash-table { width:100%; border-collapse:collapse; margin-top:14px; font-size:12px; }
+.sm-dash-table th, .sm-dash-table td { text-align:left; padding:7px 8px; border-bottom:1px solid rgba(255,255,255,.07); color:rgba(255,255,255,.7); }
+.sm-dash-table th { color:rgba(255,255,255,.45); font-weight:500; text-transform:uppercase; font-size:10px; letter-spacing:.5px; }
+.sm-dash-table td:last-child, .sm-dash-table th:last-child { text-align:right; font-variant-numeric:tabular-nums; }
+
+.sm-dash-footer { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding-top:14px; border-top:1px solid rgba(255,255,255,.07); }
+.sm-dash-reset { padding:9px 18px; border-radius:30px; border:1px solid rgba(226,121,92,.4); background:rgba(226,121,92,.08); color:#e2795c; font-size:11px; letter-spacing:.5px; cursor:pointer; touch-action:manipulation; transition:background .2s,border-color .2s; }
+.sm-dash-reset:hover { background:rgba(226,121,92,.16); border-color:rgba(226,121,92,.6); }
+.sm-dash-hint { font-size:10.5px; color:rgba(255,255,255,.35); }
+.sm-dash-hint code { color:rgba(255,255,255,.5); }
+
+.sm-dash-tooltip { position:fixed; z-index:90; transform:translate(-50%,-100%); padding:6px 10px; border-radius:8px; background:#050505; border:1px solid rgba(212,175,55,.35); color:#fff; font-size:11.5px; white-space:nowrap; pointer-events:none; opacity:0; transition:opacity .15s; box-shadow:0 12px 30px -10px rgba(0,0,0,.7); }
+.sm-dash-tooltip.show { opacity:1; }
+
+@media (max-width:480px){ .sm-dash-panel{padding:26px 18px;} .sm-dash-bar-label{flex-basis:104px;font-size:11px;} }
+
+/* ---- reveal on scroll ---- */
+.reveal { opacity:0; transform:perspective(1200px) rotateX(-14deg) translateY(34px); transform-origin:50% 100%; transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity:1; transform:perspective(1200px) rotateX(0deg) translateY(0); }
+
+@media (max-width:860px) {
+  .sm-navlinks, #smNav .sm-nav-cta { display:none; }
+  .sm-burger { display:flex; }
+  .sm-about { grid-template-columns:1fr; }
+  .sm-about-visual { order:-1; max-width:220px; }
+  .sm-contact { grid-template-columns:1fr; }
+}
+@media (max-width:640px){ .sm-title{font-size:40px;} .sm-hero{height:520px;} .sm-rating{display:none;} .sm-about-features{grid-template-columns:1fr;} }
+@media (max-width:380px){ .sm-hero-copy{left:20px;right:20px;bottom:30px;} .sm-title{font-size:34px;} .sm-kicker{font-size:10px;padding:5px 12px;} .sm-section{padding:56px 20px;} .sm-nav{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));} }
+</style>
+</head>
+<body>
+<div class="sm-root" id="smRoot">
+  <div class="sm-cursor" id="smCursor"></div>
+
+  <nav class="sm-nav" id="smNav">
+    <a href="#topo" class="sm-logo" aria-label="Stylo·Man Barbearia — início">
+      <img src="stylo-man-logo.jpg" alt="Stylo Man Barbearia" class="sm-logo-img">
+    </a>
+    <div class="sm-navright">
+      <div class="sm-navlinks" id="smNavLinks">
+        <a href="#servicos" data-p="Quais são os serviços e preços da Barbearia Stylo Man?">Serviços</a>
+        <a href="#galeria" data-p="Quero ver fotos de cortes feitos na Barbearia Stylo Man">Galeria</a>
+        <a href="#experiencia" data-p="Me conte sobre a experiência e o ambiente da Barbearia Stylo Man">Experiência</a>
+        <a href="#depoimentos" data-p="O que os clientes falam sobre a Barbearia Stylo Man?">Depoimentos</a>
+        <a href="#contato" data-p="Como faço para agendar um horário na Barbearia Stylo Man?">Contato</a>
+      </div>
+      <a class="sm-nav-cta" href="#" data-booking-link data-track-label="Agendar (menu)">Agendar</a>
+    </div>
+    <button class="sm-burger" id="smBurger" aria-label="Abrir menu" aria-expanded="false" aria-controls="smMobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="sm-mobile-menu" id="smMobileMenu">
+    <a href="#servicos" data-p="Quais são os serviços e preços da Barbearia Stylo Man?">Serviços</a>
+    <a href="#galeria" data-p="Quero ver fotos de cortes feitos na Barbearia Stylo Man">Galeria</a>
+    <a href="#experiencia" data-p="Me conte sobre a experiência e o ambiente da Barbearia Stylo Man">Experiência</a>
+    <a href="#depoimentos" data-p="O que os clientes falam sobre a Barbearia Stylo Man?">Depoimentos</a>
+    <a href="#contato" data-p="Como faço para agendar um horário na Barbearia Stylo Man?">Contato</a>
+    <a class="sm-nav-cta" href="#" data-booking-link data-track-label="Agendar (menu mobile)">Agendar Agora</a>
+  </div>
+
+  <button class="sm-topbtn" id="smTop" aria-label="Voltar ao topo">↑</button>
+
+  <div class="sm-dash-overlay" id="smDashOverlay" aria-hidden="true">
+    <div class="sm-dash-panel" role="dialog" aria-modal="true" aria-labelledby="smDashTitle">
+      <button type="button" class="sm-dash-close" id="smDashClose" aria-label="Fechar painel">✕</button>
+      <div class="sm-eyebrow">Painel interno</div>
+      <h3 id="smDashTitle" class="sm-h2" style="font-size:24px;margin-bottom:4px;">Métricas do site</h3>
+      <p class="sm-dash-note">Contagem feita só neste navegador (localStorage), sem serviço externo — não reflete visitantes reais até o site estar publicado com um analytics de verdade.</p>
+
+      <div class="sm-dash-kpis" id="smDashKpis"></div>
+
+      <div class="sm-dash-section">
+        <h4>Cliques por botão</h4>
+        <div class="sm-dash-bars" id="smDashClickBars"></div>
+      </div>
+
+      <div class="sm-dash-section">
+        <h4>Visualizações — últimos 7 dias</h4>
+        <div class="sm-dash-bars sm-dash-bars-cols" id="smDashViewBars"></div>
+      </div>
+
+      <details class="sm-dash-table-wrap">
+        <summary>Ver como tabela</summary>
+        <table class="sm-dash-table" id="smDashClickTable"></table>
+        <table class="sm-dash-table" id="smDashViewTable"></table>
+      </details>
+
+      <div class="sm-dash-footer">
+        <button type="button" class="sm-dash-reset" id="smDashReset">Zerar dados locais</button>
+        <span class="sm-dash-hint">Acesse a qualquer momento adicionando <code>#admin</code> no final da URL.</span>
+      </div>
+    </div>
+  </div>
+  <div class="sm-dash-tooltip" id="smDashTooltip" role="tooltip"></div>
+
+  <main>
+    <section class="sm-hero" id="topo">
+      <div class="sm-hero-fallback"></div>
+      <video class="sm-hero-video" id="smHeroVideo" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="stylo-man-hero-bg.mp4" type="video/mp4">
+      </video>
+      <div class="sm-hero-overlay" aria-hidden="true"></div>
+      <div class="sm-dust" id="smDust" aria-hidden="true"></div>
+      <div class="sm-hero-copy">
+        <span class="sm-kicker">Barbearia Premium · Salvador</span>
+        <h1 class="sm-title">
+          <span>A ARTE DE</span>
+          <span class="gold">SE CUIDAR</span>
+        </h1>
+        <p class="sm-sub">Precisão, estilo e um ambiente climatizado onde cada corte é uma experiência. A única da região que domina todos os tipos de cabelo.</p>
+      </div>
+      <div class="sm-rating">
+        <div class="num">4,9</div>
+        <div class="sm-stars">★★★★★</div>
+        <small>91 avaliações · Google</small>
+      </div>
+      <div class="sm-scroll-hint" aria-hidden="true">▼ role para explorar</div>
+    </section>
+
+    <div class="sm-trustbar">
+      <div><span class="ic">★</span> Nota 4,9 no Google</div>
+      <div><span class="ic">❄</span> Ambiente Climatizado</div>
+      <div><span class="ic">✂</span> Técnica Premiada</div>
+      <div><span class="ic">✦</span> Todos os Tipos de Cabelo</div>
+    </div>
+
+    <div class="sm-divider"></div>
+
+    <section class="sm-section" id="servicos">
+      <div class="sm-eyebrow reveal">O que fazemos</div>
+      <h2 class="sm-h2 reveal">Serviços</h2>
+      <p class="sm-lead reveal">Cada serviço executado com técnica de barbeiro premiado. Escolha a sua experiência.</p>
+      <div class="sm-grid" id="smServices"></div>
+    </section>
+
+    <div class="sm-divider"></div>
+
+    <section class="sm-section" id="galeria">
+      <div class="sm-eyebrow reveal">Trabalho na prática</div>
+      <h2 class="sm-h2 reveal">Galeria</h2>
+      <p class="sm-lead reveal">Alguns cortes recentes, direto da cadeira.</p>
+      <div class="sm-gallery" id="smGallery"></div>
+    </section>
+
+    <div class="sm-divider"></div>
+
+    <section class="sm-section sm-about" id="experiencia">
+      <div>
+        <div class="sm-eyebrow reveal">Por que Stylo·Man</div>
+        <h2 class="sm-h2 reveal">A experiência</h2>
+        <p class="sm-lead reveal" style="margin-bottom:24px;">Não é só um corte. É um ritual pensado em cada detalhe, do primeiro café à navalha final.</p>
+        <ul class="sm-about-features">
+          <li class="reveal"><span class="ic">❄</span><b>Ambiente Climatizado</b><p>Espaço pensado pra você relaxar do início ao fim do atendimento, mesmo nos dias mais quentes de Salvador.</p></li>
+          <li class="reveal"><span class="ic">✂</span><b>Técnica Premiada</b><p>Cada serviço executado por barbeiro premiado, com acabamento de precisão.</p></li>
+          <li class="reveal"><span class="ic">✦</span><b>Todos os Tipos de Cabelo</b><p>A única da região que domina do liso ao crespo, com o mesmo padrão de excelência.</p></li>
+          <li class="reveal"><span class="ic">⚉</span><b>Ritual Completo</b><p>Toalha quente, navalha e óleos — o ritual completo de barbearia tradicional.</p></li>
+        </ul>
+      </div>
+      <div class="sm-about-visual reveal" aria-hidden="true">
+        <div class="sm-about-ring"></div>
+        <div class="sm-about-ring r2"></div>
+        <div class="sm-about-mono">
+          <div class="sm-about-face sm-about-face-front"><span class="gold">S</span><span class="gold">·</span><span class="gold">M</span></div>
+          <div class="sm-about-face sm-about-face-back"><span class="gold">✂</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sm-divider"></div>
+
+    <section class="sm-section" id="depoimentos" style="padding-top:70px;">
+      <div class="sm-eyebrow reveal">Quem já sentou na cadeira</div>
+      <h2 class="sm-h2 reveal">Depoimentos</h2>
+      <p class="sm-lead reveal">Nota 4,9 construída avaliação por avaliação, corte por corte.</p>
+      <div class="sm-testimonials" id="smQuotes"></div>
+    </section>
+
+    <div class="sm-divider"></div>
+
+    <section class="sm-section" id="contato">
+      <div class="sm-eyebrow reveal">Onde estamos</div>
+      <h2 class="sm-h2 reveal">Localização &amp; Contato</h2>
+      <p class="sm-lead reveal">Vem tomar um café enquanto prepara o próximo corte.</p>
+      <div class="sm-contact">
+        <div class="sm-map reveal">
+          <iframe title="Localização Stylo·Man Barbearia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Vasco+da+Gama%2C+613%2C+Santa+Madalena%2C+Salvador+-+BA&output=embed"></iframe>
+        </div>
+        <div class="sm-contact-card reveal">
+          <div class="sm-contact-row"><span class="ic">⌖</span><div><b>Endereço</b><span>Av. Vasco da Gama, 613 · Box 05<br>Santa Madalena, Salvador — BA</span></div></div>
+          <div class="sm-contact-row"><span class="ic">⧗</span><div><b>Horário</b><span id="smStatus">—</span></div></div>
+          <div class="sm-contact-row"><span class="ic">★</span><div><b>Avaliação</b><span>4,9 · 91 avaliações no Google</span></div></div>
+          <a class="sm-btn" href="#" data-wa data-track-label="WhatsApp (contato)" data-p="Quero agendar um horário na Barbearia Stylo Man. Quais os próximos passos?">FALAR NO WHATSAPP ✦</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="sm-divider"></div>
+
+    <section class="sm-cta">
+      <div class="sm-eyebrow reveal" style="text-align:center;">Pronto para o próximo corte?</div>
+      <h2 class="sm-h2 reveal">Reserve sua experiência</h2>
+      <a class="sm-btn reveal" href="#" data-booking-link data-track-label="Agendar (CTA final)">AGENDAR AGORA ✦</a>
+      <div class="sm-info">
+        <div><div class="lab">Endereço</div><div class="val">Av. Vasco da Gama, 613 · Box 05</div></div>
+        <div><div class="lab">Bairro</div><div class="val">Santa Madalena, Salvador — BA</div></div>
+        <div><div class="lab">Horário</div><div class="val" id="smStatus2">—</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sm-footer">© <span id="smYear"></span> Stylo·Man Barbearia · Santa Madalena, Salvador — BA <button type="button" class="sm-dash-trigger" id="smDashTrigger" aria-label="Abrir painel de métricas">⚙</button></footer>
+</div>
+
+<script>
+(function(){
+  const WHATSAPP_NUMBER = '5571988465945';
+  function waLink(msg){ return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`; }
+
+  // link do chat de agendamento da Stylo·Man no InBarberApp
+  const BOOKING_URL = 'https://chat.inbarberapp.com/?id=fcc97b9a-b7df-445a-8210-153f232dcdd5';
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const HOURS = { 0:null, 1:[9,18], 2:[9,18], 3:[9,18], 4:[9,18], 5:[8,20], 6:[8,20] };
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function updateStatus(){
+    const now = new Date();
+    const today = HOURS[now.getDay()];
+    const h = now.getHours() + now.getMinutes()/60;
+    let text, open;
+    if(!today){ text='Fechado hoje'; open=false; }
+    else { const [o,c]=today; open = h>=o && h<c; text = open ? `Aberto · fecha ${pad(c)}:00` : `Fechado · abre ${pad(o)}:00`; }
+    document.querySelectorAll('#smStatus,#smStatus2').forEach(el=>{ el.textContent=text; el.classList.toggle('closed', !open); });
+  }
+  updateStatus(); setInterval(updateStatus, 60000);
+  document.getElementById('smYear').textContent = new Date().getFullYear();
+
+  // reusable mouse-driven 3D tilt — sombra acompanha a inclinação, simulando uma fonte de luz
+  function tilt3D(el, opts){
+    if(!el || prefersReducedMotion) return;
+    opts = opts || {};
+    const max = opts.max || 8, lift = opts.lift || 10, glow = !!opts.glow, shadow = opts.shadow !== false;
+    el.addEventListener('mousemove', e=>{
+      const r=el.getBoundingClientRect();
+      const px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+      const rx=(py-0.5)*-max*2, ry=(px-0.5)*max*2;
+      if(glow){ el.style.setProperty('--mx',(e.clientX-r.left)+'px'); el.style.setProperty('--my',(e.clientY-r.top)+'px'); }
+      el.style.transform=`perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateZ(${lift}px)`;
+      if(shadow){
+        const sx = -ry*1.6, sy = 16 - rx*1.3;
+        el.style.boxShadow = `${sx}px ${sy}px 42px -14px rgba(0,0,0,.6), 0 0 34px -8px rgba(212,175,55,.28)`;
+      }
+    });
+    el.addEventListener('mouseleave',()=>{ el.style.transform=''; if(shadow) el.style.boxShadow=''; });
+  }
+
+  const services = [
+    {ic:'✂', t:'Corte Clássico', d:'Máquina e tesoura com acabamento perfeito para todos os tipos de cabelo, inclusive liso.', p:'R$ 35', u:'/ sessão'},
+    {ic:'⚉', t:'Barba Premium', d:'Toalha quente, navalha e óleos. O ritual completo de barbearia tradicional.', p:'R$ 30', u:'/ sessão'},
+    {ic:'✦', t:'Combo Stylo', d:'Corte + barba + finalização. A experiência completa em ambiente climatizado.', p:'R$ 55', u:'/ combo'},
+    {ic:'♛', t:'Corte Infantil', d:'Paciência e carinho com os pequenos. Educação e ambiente confortável nota 10.', p:'R$ 30', u:'/ sessão'}
+  ];
+  const quotes = [
+    {q:'Único salão da região que sabe cortar cabelo liso! Recomendo.', n:'Charles', r:'Local Guide · 53 fotos', a:'C'},
+    {q:'Fiquei com receio de trocar mas troquei e não me arrependo. O corte fica shoooow!', n:'Ivan Dantas', r:'Local Guide', a:'I'},
+    {q:'Ambiente climatizado e o carisma do profissional 100%. Atendimento nota 10.', n:'Manuela Costa', r:'Cliente', a:'M'}
+  ];
+  const sv = document.getElementById('smServices');
+  services.forEach((s,i)=>{ const el=document.createElement('div'); el.className='sm-card reveal'; el.style.transitionDelay=(i*0.08)+'s';
+    el.innerHTML=`<div class="ic">${s.ic}</div><h3>${s.t}</h3><p>${s.d}</p><div class="price">${s.p} <small>${s.u}</small></div>`;
+    el.querySelector('.ic').style.animationDelay=(i*0.2)+'s';
+    tilt3D(el,{max:10,lift:20,glow:true});
+    sv.appendChild(el);
+  });
+  const qc = document.getElementById('smQuotes');
+  quotes.forEach((q,i)=>{ const el=document.createElement('div'); el.className='sm-quote reveal'; el.style.transitionDelay=(i*0.08)+'s';
+    el.innerHTML=`<p>“${q.q}”</p><div class="who"><div class="av">${q.a}</div><div><b>${q.n}</b><span>${q.r}</span></div></div>`;
+    tilt3D(el,{max:8,lift:16,glow:true});
+    qc.appendChild(el);
+  });
+
+  // galeria de fotos — adicione mais arquivos galeria-N.jpg na pasta do site conforme tiver novas fotos
+  const galleryFiles = ['galeria-1.jpg','galeria-2.jpg','galeria-3.jpg'];
+  const gl = document.getElementById('smGallery');
+  galleryFiles.forEach((src,i)=>{
+    const el=document.createElement('div'); el.className='sm-gallery-item reveal'; el.style.transitionDelay=(i*0.06)+'s';
+    const img=document.createElement('img');
+    img.loading='lazy'; img.alt=`Corte realizado na Stylo·Man Barbearia — foto ${i+1}`;
+    img.addEventListener('error',()=>{ el.classList.add('sm-gallery-empty'); img.remove(); });
+    img.src=src;
+    el.appendChild(img);
+    tilt3D(el,{max:9,lift:18,glow:true});
+    gl.appendChild(el);
+  });
+
+  // 3D tilt on the other card-like surfaces
+  document.querySelectorAll('.sm-trustbar > div').forEach(el=>tilt3D(el,{max:7,lift:10}));
+  document.querySelectorAll('.sm-about-features li').forEach(el=>tilt3D(el,{max:7,lift:12}));
+  tilt3D(document.querySelector('.sm-contact-card'),{max:6,lift:10});
+  tilt3D(document.querySelector('.sm-rating'),{max:9,lift:22});
+
+  // wire whatsapp links
+  document.querySelectorAll('[data-wa]').forEach(el=>{
+    el.setAttribute('href', waLink(el.getAttribute('data-p') || 'Olá! Quero agendar um horário na Stylo·Man.'));
+    el.setAttribute('target','_blank');
+    el.setAttribute('rel','noopener');
+  });
+
+  // wire booking (InBarberApp) links
+  document.querySelectorAll('[data-booking-link]').forEach(el=>{
+    el.setAttribute('href', BOOKING_URL);
+    el.setAttribute('target','_blank');
+    el.setAttribute('rel','noopener');
+  });
+
+  // ---- MÉTRICAS LOCAIS (sem SaaS) ----
+  (function(){
+    const EVENTS_KEY = 'smAnalyticsEvents';
+    const MAX_EVENTS = 2000;
+
+    function loadEvents(){
+      try { return JSON.parse(localStorage.getItem(EVENTS_KEY)) || []; }
+      catch(e){ return []; }
+    }
+    function saveEvents(events){
+      try { localStorage.setItem(EVENTS_KEY, JSON.stringify(events.slice(-MAX_EVENTS))); }
+      catch(e){}
+    }
+    function track(type, label){
+      const events = loadEvents();
+      events.push({ type, label: label || null, ts: Date.now() });
+      saveEvents(events);
+    }
+
+    track('view');
+    document.querySelectorAll('[data-track-label]').forEach(el=>{
+      el.addEventListener('click', ()=> track('click', el.getAttribute('data-track-label')));
+    });
+
+    const overlay = document.getElementById('smDashOverlay');
+    if(!overlay) return;
+    const closeBtn = document.getElementById('smDashClose');
+    const resetBtn = document.getElementById('smDashReset');
+    const kpisEl = document.getElementById('smDashKpis');
+    const clickBarsEl = document.getElementById('smDashClickBars');
+    const viewBarsEl = document.getElementById('smDashViewBars');
+    const clickTableEl = document.getElementById('smDashClickTable');
+    const viewTableEl = document.getElementById('smDashViewTable');
+    const tooltip = document.getElementById('smDashTooltip');
+
+    const CLICK_LABELS = ['Agendar (menu)','Agendar (menu mobile)','Agendar (CTA final)','WhatsApp (contato)'];
+
+    function dateKey(ts){
+      const d = new Date(ts);
+      return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+    }
+    function fmt(n){ return n.toLocaleString('pt-BR'); }
+
+    function computeStats(){
+      const events = loadEvents();
+      const views = events.filter(e=>e.type==='view');
+      const clicksByLabel = {};
+      events.filter(e=>e.type==='click').forEach(e=>{ clicksByLabel[e.label] = (clicksByLabel[e.label]||0) + 1; });
+      const bookingClicks = ['Agendar (menu)','Agendar (menu mobile)','Agendar (CTA final)'].reduce((s,l)=>s+(clicksByLabel[l]||0),0);
+      const waClicks = clicksByLabel['WhatsApp (contato)'] || 0;
+
+      const days = [];
+      for(let i=6;i>=0;i--){
+        const d = new Date(); d.setDate(d.getDate()-i);
+        const key = dateKey(d.getTime());
+        const label = `${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+        const count = views.filter(e=>dateKey(e.ts)===key).length;
+        days.push({ key, label, count });
+      }
+      const distinctDays = new Set(events.map(e=>dateKey(e.ts))).size;
+      return { totalViews: views.length, bookingClicks, waClicks, clicksByLabel, days, distinctDays };
+    }
+
+    function showTooltip(target, text){
+      tooltip.textContent = text;
+      tooltip.classList.add('show');
+      const r = target.getBoundingClientRect();
+      tooltip.style.left = (r.left + r.width/2) + 'px';
+      tooltip.style.top = (r.top - 8) + 'px';
+    }
+    function hideTooltip(){ tooltip.classList.remove('show'); }
+
+    function renderRowBar(container, label, value, max){
+      const pct = max > 0 ? Math.max((value/max)*100, value>0?3:0) : 0;
+      const row = document.createElement('div');
+      row.className = 'sm-dash-bar-row';
+      row.tabIndex = 0;
+      const lab = document.createElement('div'); lab.className='sm-dash-bar-label'; lab.textContent=label;
+      const track = document.createElement('div'); track.className='sm-dash-bar-track';
+      const fill = document.createElement('div'); fill.className='sm-dash-bar-fill'; fill.style.width=pct+'%';
+      track.appendChild(fill);
+      const val = document.createElement('div'); val.className='sm-dash-bar-value'; val.textContent=fmt(value);
+      row.appendChild(lab); row.appendChild(track); row.appendChild(val);
+      const onEnter = ()=>showTooltip(row, `${label}: ${fmt(value)}`);
+      row.addEventListener('mouseenter', onEnter);
+      row.addEventListener('focus', onEnter);
+      row.addEventListener('mouseleave', hideTooltip);
+      row.addEventListener('blur', hideTooltip);
+      container.appendChild(row);
+    }
+
+    function renderColBar(container, label, value, max){
+      const pct = max > 0 ? Math.max((value/max)*100, value>0?4:0) : 0;
+      const col = document.createElement('div');
+      col.className = 'sm-dash-col';
+      col.tabIndex = 0;
+      const val = document.createElement('div'); val.className='sm-dash-col-value'; val.textContent=fmt(value);
+      const track = document.createElement('div'); track.className='sm-dash-col-track';
+      const fill = document.createElement('div'); fill.className='sm-dash-col-fill'; fill.style.height=pct+'%';
+      track.appendChild(fill);
+      const lab = document.createElement('div'); lab.className='sm-dash-col-label'; lab.textContent=label;
+      col.appendChild(val); col.appendChild(track); col.appendChild(lab);
+      const onEnter = ()=>showTooltip(col, `${label}: ${fmt(value)}`);
+      col.addEventListener('mouseenter', onEnter);
+      col.addEventListener('focus', onEnter);
+      col.addEventListener('mouseleave', hideTooltip);
+      col.addEventListener('blur', hideTooltip);
+      container.appendChild(col);
+    }
+
+    function renderTable(table, caption, headLabel, rows){
+      table.innerHTML = '';
+      const cap = document.createElement('caption'); cap.textContent = caption; table.appendChild(cap);
+      const thead = document.createElement('thead');
+      const htr = document.createElement('tr');
+      const th1 = document.createElement('th'); th1.textContent = headLabel;
+      const th2 = document.createElement('th'); th2.textContent = 'Contagem';
+      htr.appendChild(th1); htr.appendChild(th2); thead.appendChild(htr); table.appendChild(thead);
+      const tbody = document.createElement('tbody');
+      rows.forEach(([label,value])=>{
+        const tr = document.createElement('tr');
+        const td1 = document.createElement('td'); td1.textContent = label;
+        const td2 = document.createElement('td'); td2.textContent = fmt(value);
+        tr.appendChild(td1); tr.appendChild(td2); tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+    }
+
+    function renderDashboard(){
+      const stats = computeStats();
+
+      kpisEl.innerHTML = '';
+      [
+        ['Visualizações (este navegador)', fmt(stats.totalViews)],
+        ['Cliques em Agendar', fmt(stats.bookingClicks)],
+        ['Cliques no WhatsApp', fmt(stats.waClicks)],
+        ['Dias com dados', fmt(stats.distinctDays)]
+      ].forEach(([label,value])=>{
+        const tile = document.createElement('div'); tile.className='sm-dash-kpi';
+        const lab = document.createElement('div'); lab.className='sm-dash-kpi-label'; lab.textContent=label;
+        const val = document.createElement('div'); val.className='sm-dash-kpi-value'; val.textContent=value;
+        tile.appendChild(lab); tile.appendChild(val);
+        kpisEl.appendChild(tile);
+      });
+
+      clickBarsEl.innerHTML = '';
+      const clickValues = CLICK_LABELS.map(l=>stats.clicksByLabel[l]||0);
+      const clickMax = Math.max(...clickValues, 1);
+      CLICK_LABELS.forEach((l,i)=>renderRowBar(clickBarsEl, l, clickValues[i], clickMax));
+
+      viewBarsEl.innerHTML = '';
+      const viewMax = Math.max(...stats.days.map(d=>d.count), 1);
+      stats.days.forEach(d=>renderColBar(viewBarsEl, d.label, d.count, viewMax));
+
+      renderTable(clickTableEl, 'Cliques por botão', 'Botão', CLICK_LABELS.map((l,i)=>[l, clickValues[i]]));
+      renderTable(viewTableEl, 'Visualizações por dia', 'Dia', stats.days.map(d=>[d.label, d.count]));
+    }
+
+    function openDash(){
+      renderDashboard();
+      overlay.classList.add('open');
+      overlay.setAttribute('aria-hidden','false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeDash(){
+      overlay.classList.remove('open');
+      overlay.setAttribute('aria-hidden','true');
+      document.body.style.overflow = '';
+      if(location.hash === '#admin'){ history.replaceState(null, '', location.pathname + location.search); }
+    }
+    function checkHash(){
+      if(location.hash === '#admin'){ openDash(); } else { closeDash(); }
+    }
+    window.addEventListener('hashchange', checkHash);
+    checkHash();
+
+    const trigger = document.getElementById('smDashTrigger');
+    if(trigger){ trigger.addEventListener('click', ()=>{ location.hash = '#admin'; }); }
+
+    closeBtn.addEventListener('click', closeDash);
+    overlay.addEventListener('click', e=>{ if(e.target === overlay) closeDash(); });
+    document.addEventListener('keydown', e=>{ if(e.key === 'Escape' && overlay.classList.contains('open')) closeDash(); });
+    resetBtn.addEventListener('click', ()=>{
+      if(confirm('Apagar todos os dados de métricas salvos neste navegador?')){
+        localStorage.removeItem(EVENTS_KEY);
+        renderDashboard();
+      }
+    });
+  })();
+
+  // magnetic + prompt wiring (works standalone via real href, or inside a host that provides window.sendPrompt)
+  document.querySelectorAll('[data-p]').forEach(b=>{
+    b.addEventListener('click',e=>{ if(window.sendPrompt){ e.preventDefault(); sendPrompt(b.getAttribute('data-p')); } });
+    b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.3}px,${(e.clientY-r.top-r.height/2)*.3}px)`;});
+    b.addEventListener('mouseleave',()=>{b.style.transform='';});
+  });
+
+  // custom cursor
+  const root=document.getElementById('smRoot'), cur=document.getElementById('smCursor');
+  root.addEventListener('mousemove',e=>{cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';});
+  root.querySelectorAll('a,button,.sm-card,.sm-quote').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{cur.style.width='54px';cur.style.height='54px';cur.style.background='rgba(212,175,55,.15)';});
+    el.addEventListener('mouseleave',()=>{cur.style.width='34px';cur.style.height='34px';cur.style.background='transparent';});
+  });
+
+  // nav: scrolled background + back-to-top + scrollspy
+  const navEl=document.getElementById('smNav'), topBtn=document.getElementById('smTop');
+  window.addEventListener('scroll',()=>{
+    navEl.classList.toggle('scrolled', window.scrollY>40);
+    topBtn.classList.toggle('show', window.scrollY>600);
+  },{passive:true});
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+  const spy=new IntersectionObserver(entries=>{
+    entries.forEach(en=>{ if(en.isIntersecting){
+      document.querySelectorAll('.sm-navlinks a,.sm-mobile-menu a').forEach(a=>{
+        a.classList.toggle('active', a.getAttribute('href')===`#${en.target.id}`);
+      });
+    }});
+  },{rootMargin:'-45% 0px -45% 0px'});
+  document.querySelectorAll('main section[id]').forEach(s=>spy.observe(s));
+
+  // mobile menu
+  const burger=document.getElementById('smBurger'), mmenu=document.getElementById('smMobileMenu');
+  burger.addEventListener('click',()=>{
+    const open=mmenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  mmenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    mmenu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); document.body.style.overflow='';
+  }));
+
+  // reveal on scroll
+  const revealEls=document.querySelectorAll('.reveal');
+  const ro=new IntersectionObserver(entries=>{
+    entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); ro.unobserve(en.target); } });
+  },{threshold:0.15});
+  revealEls.forEach(el=>ro.observe(el));
+
+  // ---- VIDEO HERO ----
+  const heroEl=document.querySelector('.sm-hero');
+  const heroVideo=document.getElementById('smHeroVideo');
+  const dustHost=document.getElementById('smDust');
+  const heroCopyEl=document.querySelector('.sm-hero-copy');
+  const hasFinePointer=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const conn=navigator.connection||navigator.webkitConnection||navigator.mozConnection;
+  const isSlowOrSaveData=!!conn && (conn.saveData || /^(slow-2g|2g)$/.test(conn.effectiveType||''));
+
+  heroVideo.addEventListener('error',()=>{ heroVideo.style.display='none'; });
+  if(isSlowOrSaveData){
+    // respeita economia de dados / conexão lenta: não força o download do vídeo de fundo
+    heroVideo.removeAttribute('autoplay');
+    heroVideo.preload='none';
+    heroVideo.style.display='none';
+  }
+
+  // gold dust particles (lightweight CSS version, no WebGL) — pulados com prefers-reduced-motion
+  if(!prefersReducedMotion){
+    for(let i=0;i<16;i++){
+      const d=document.createElement('span');
+      const size=2+Math.random()*3;
+      d.style.left=Math.random()*100+'%';
+      d.style.width=size+'px'; d.style.height=size+'px';
+      d.style.animationDelay=(Math.random()*8)+'s';
+      d.style.animationDuration=(6+Math.random()*6)+'s';
+      dustHost.appendChild(d);
+    }
+  }
+
+  // parallax do mouse: só em dispositivos com mouse de verdade (evita rodar rAF à toa em celular/tablet)
+  // três camadas em profundidades diferentes (vídeo, poeira, texto) reforçam a sensação de 3D
+  if(hasFinePointer && !prefersReducedMotion){
+    let heroTX=0,heroTY=0,heroTTX=0,heroTTY=0,heroRaf=null;
+    heroEl.addEventListener('mousemove',e=>{
+      const r=heroEl.getBoundingClientRect();
+      heroTTX=((e.clientX-r.left)/r.width-0.5)*16;
+      heroTTY=((e.clientY-r.top)/r.height-0.5)*16;
+    });
+    heroEl.addEventListener('mouseleave',()=>{ heroTTX=0; heroTTY=0; });
+    function heroParallaxLoop(){
+      heroTX+=(heroTTX-heroTX)*0.06; heroTY+=(heroTTY-heroTY)*0.06;
+      heroVideo.style.transform=`scale(1.06) translate(${heroTX}px,${heroTY}px)`;
+      dustHost.style.transform=`translate(${-heroTX*2}px,${-heroTY*2}px)`;
+      if(heroCopyEl) heroCopyEl.style.transform=`translate(${-heroTX*0.4}px,${-heroTY*0.4}px)`;
+      heroRaf=requestAnimationFrame(heroParallaxLoop);
+    }
+    const heroIO=new IntersectionObserver(es=>{es.forEach(en=>{
+      if(en.isIntersecting){ if(!heroRaf) heroParallaxLoop(); } else { cancelAnimationFrame(heroRaf); heroRaf=null; }
+    });},{threshold:0.01});
+    heroIO.observe(heroEl);
+  }
+})();
+</script>
+</body>
+</html>
